@@ -2,7 +2,7 @@
   "slug": "abi-meme-encoder",
   "name": "ABI Meme Encoder",
   "kind": "evm",
-  "description": "Encode meme captions and provenance into deterministic hex calldata.",
+  "description": "Static browser tool that turns a meme caption and provenance fields into 0x hex calldata (the UTF-8 bytes of your text, not Solidity ABI encoding) inside a SHA-256 hashed JSON envelope, with a byte meter against Solana's 4,096-byte transaction v1 limit.",
   "chain": "EVM + Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

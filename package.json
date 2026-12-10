@@ -1,6 +1,28 @@
 {
   "name": "abi-meme-encoder",
   "version": "0.1.0",
+  "description": "Static browser tool that turns a meme caption and provenance fields into 0x hex calldata (the UTF-8 bytes of your text, not Solidity ABI encoding) inside a SHA-256 hashed JSON envelope, with a byte meter against Solana's 4,096-byte transaction v1 limit.",
+  "keywords": [
+    "evm",
+    "calldata",
+    "hex-encoding",
+    "solana",
+    "transaction-v1",
+    "eip-1193",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/abi-meme-encoder/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/abi-meme-encoder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/abi-meme-encoder/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

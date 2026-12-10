@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Encode meme captions and provenance into deterministic hex calldata.
+Encode a meme caption and provenance fields as `0x` hex of the text's UTF-8 bytes (not Solidity ABI encoding), inside a hashed JSON envelope, and show how it sizes against the 4,096-byte Solana transaction v1 limit.
 
 ## User flow
 
